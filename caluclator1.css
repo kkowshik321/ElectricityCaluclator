@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:coral;
+    margin: 5%;
+  
+}
+.container{
+    display:flex;
+    flex-direction: column;
+    justify-items: center;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid var(--kane);
+    border-radius: 10px;
+    background-color: rgb(240, 240, 240);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    position: relative;
+    transition: background-color 1s ease-in-out;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+th{
+    background-color:darkkhaki;
+    padding: 10px;
+}
+td{
+    padding: 7px;
+    
+}
+#units{
+    width: 100%;
+    padding: 7px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 1px solid var(--stokes);
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+}
+button{
+    padding: 10px 15px;
+    background-color: var(--kane);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: #ff00b3;
+    box-shadow: 0 4px 8px 0 rgba(255, 0, 179, 0.2), 0 6px 20px 0 rgba(255, 0, 179, 0.19);
+    margin-left: 30%;
+}
+button:hover{
+        background-color:darkkhaki;
+    }
+.h{
+    text-align: center;
+
+}
+.color-picker{
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    display: flex;
+    gap: 10px;
+}
+.color-btn{
+    width: 20px;
+    height: 20px;
+    border-radius: 100%;
+    cursor: pointer;
+    border: 2px solid white
+}

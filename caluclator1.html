@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link rel="stylesheet" href="caluclator1.css">
+</head>
+<body>
+    <div class="container" id="container">
+        <h2>Electricity Bill Calculator</h2>
+        <h3>Current Tarrif Slabs</h3>
+        <div class="table1">
+            <table border="1px">
+                <tr>
+                    <th>Units Consumed</th>
+                    <th>Rate per Unit (in Rs.)</th>
+                </tr>
+                <tr>
+                    <td>0-100</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>101-200</td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td>above 200</td>
+                    <td>10</td>
+                </tr>
+            </table>
+        </div>
+        <div class="table2">
+            <h3 class="h">Enter Units Consumed</h3>
+             <input type="number" id="units" placeholder="Enter units">
+            <button id="button" onclick="calculateBill()">Calculate Bill</button>
+        </div>
+        <h3 class="h" id="result"></h3>
+         <div class="color-picker">
+                <div class="color-btn" style="background-color: cadetblue;" onclick="kowshik('cadetblue')"></div>
+                <div class="color-btn" style="background-color:brown;" onclick="kowshik('brown')"></div>
+                <div class="color-btn" style="background-color:chocolate;" onclick="kowshik('chocolate')"></div>
+                <div class="color-btn" style="background-color:crimson;" onclick="kowshik('crimson')"></div>
+    </div>
+    <script>
+         function kowshik(color)
+        {
+            document.getElementById('container').style.backgroundColor=color
+            document.getElementById('button').style.backgroundColor=color
+        }
+    </script>
+    <script src="caluclator1.js"></script>
+    
+</body>
+</html>
